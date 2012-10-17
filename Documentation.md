@@ -1,3 +1,4 @@
+
 # What is Flight?
 
 Flight is a fast, simple, extensible framework for PHP.
