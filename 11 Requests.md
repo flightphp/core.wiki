@@ -1,7 +1,7 @@
 Flight encapsulates the HTTP request into a single object, which can be accessed by doing:
-
+```php
     $request = Flight::request();
-
+```
 The request object provides the following properties:
 
     url - The URL being requested
@@ -22,9 +22,10 @@ The request object provides the following properties:
 
 You can access the `query`, `data`, `cookies`, and `files` properties as arrays or objects.
 So, to get a query string parameter, you can do:
-
+```php
     $id = Flight::request()->query['id'];
-
+```
 Or you can do:
-
+```php
     $id = Flight::request()->query->id;
+```
