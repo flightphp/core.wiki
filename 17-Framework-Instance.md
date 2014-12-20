@@ -1,5 +1,5 @@
 Instead of running Flight as a global static class, you can optionally run it as an object instance.
-
+```php
     require 'flight/autoload.php';
 
     use flight\Engine;
@@ -11,5 +11,5 @@ Instead of running Flight as a global static class, you can optionally run it as
     });
 
     $app->start();
-
+```
 All of the existing static methods are available as regular class methods.
