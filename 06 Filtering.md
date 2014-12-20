@@ -3,30 +3,30 @@ you need to memorize. You can filter any of the default framework methods as wel
 you've mapped.
 
 A filter function looks like this:
-
+```php
     function(&$params, &$output) {
         // Filter code
     }
-
+```
 Using the passed in variables you can manipulate the input parameters and/or the output.
 
 You can have a filter run before a method by doing:
-
+```php
     Flight::before('start', function(&$params, &$output){
         // Do something
     });
-
+```
 You can have a filter run after a method by doing:
-
+```php
     Flight::after('start', function(&$params, &$output){
         // Do something
     });
-
+```
 You can add as many filters as you want to any method. They will be called in the order
 that they are declared.
 
 Here's an example of the filtering process:
-
+```php
     // Map a custom method
     Flight::map('hello', function($name){
         return "Hello, $name!";
@@ -46,13 +46,13 @@ Here's an example of the filtering process:
 
     // Invoke the custom method
     echo Flight::hello('Bob');
-
+```
 This should display:
 
     Hello Fred! Have a nice day! 
 
 If you have defined multiple filters, you can break the chain by returning `false` in any of your filter functions:
-
+```php
     Flight::before('start', function(&$params, &$output){
         echo 'one';
     });
@@ -68,6 +68,6 @@ If you have defined multiple filters, you can break the chain by returning `fals
     Flight::before('start', function(&$params, &$output){
         echo 'three';
     });
-
+```
 Note, core methods such as `map` and `register` cannot be filtered because they are called
 directly and not invoked dynamically.
