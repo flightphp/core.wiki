@@ -10,4 +10,4 @@ So, when making a GET request using ?q=my_func, you should receive the output:
 ```php
     my_func({"id":123});
 ```
-If you don't pass in a query parameter name it will default to **jsonp**.
+If you don't pass in a query parameter name it will default to jsonp.
