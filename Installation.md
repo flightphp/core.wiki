@@ -1,5 +1,3 @@
-# Installation
-
 1\. [Download](https://github.com/mikecao/flight/tarball/master) and extract the Flight framework files to your web directory.
 
 2\. Configure your webserver.
