@@ -3,7 +3,7 @@ for the framework. It consists of core methods, which are regular static methods
 extensible methods, which can be filtered or overridden.
 
 ### Core Methods
-
+```php
     Flight::map($name, $callback) - Creates a custom framework method.
 
     Flight::register($name, $class, [$params], [$callback]) - Registers a class to a framework method.
@@ -21,9 +21,9 @@ extensible methods, which can be filtered or overridden.
     Flight::has($key) - Checks if a variable is set.
 
     Flight::clear([$key]) - Clears a variable.
-
+```
 ### Extensible Methods
-
+```php
     Flight::start() - Starts the framework.
 
     Flight::stop() - Stops the framework and sends a response.
@@ -45,5 +45,5 @@ extensible methods, which can be filtered or overridden.
     Flight::lastModified($time) - Performs last modified HTTP caching.
 
     Flight::json($data) - Sends a JSON response.
-
+```
 Any custom methods added with `map` and `register` can also be filtered.
