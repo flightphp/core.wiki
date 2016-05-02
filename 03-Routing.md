@@ -11,7 +11,7 @@ The callback can be any object that is callable. So you can use a regular functi
     }
 
     Flight::route('/', 'hello');
-```php
+```
 Or a class method:
 ```php
     class Greeting {
